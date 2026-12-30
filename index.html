@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Yeyeong (Elly) Lee, undergraduate researcher working on latent world models and flow-based generative models.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <nav aria-label="Main">
@@ -75,7 +75,14 @@
 <article>
 <h3>MarketSense AI</h3>
 <p class="meta">Team lead, team of four, Fall 2026</p>
-<p>We sorted about 30 years of KOSPI trading days into four market regimes, then compared a few rules for how much stock to hold in each. There is also a simulator where you pick your own weekly stock weight.</p>
+<p>How much stock should you hold when the market gets rough? We sorted about 30 years of KOSPI trading days into four market regimes, compared rules for setting the stock weight, and built a simulator where you pick your own.</p>
+<div class="out"><h4>Outcome</h4><p>A simple weekly volatility rule (EWMA) kept risk closest to our 15% target and had smaller losses than holding the index, in exchange for a lower return. A+ in the course.</p>
+<table><thead><tr><td></td><th scope="col">Weekly EWMA rule</th><th scope="col">Holding KOSPI</th></tr></thead><tbody>
+<tr><th scope="row">Closeness to risk target (1 is best)</th><td><b>0.85</b></td><td>0.68</td></tr>
+<tr><th scope="row">Largest drop</th><td><b>&minus;10.2%</b></td><td>&minus;12.6%</td></tr>
+<tr><th scope="row">Return</th><td>+2.3%</td><td><b>+5.0%</b></td></tr></tbody></table>
+<p class="note">Averages over 38 separate 120-day periods since 2008. Trading costs and dividends are not included.</p></div>
+<h4>The four market regimes</h4>
 <div class="bars" role="group" aria-label="KOSPI market regimes">
 <div class="head"><span>Market regime</span><span>Yearly volatility</span><span>Fall from 60-day high</span></div>
 <div><span>Calm, rising</span><span><i style="width:15.6%"></i>15.6%</span><span><i class="c" style="width:6.4%"></i>3.2%</span></div>
@@ -86,9 +93,9 @@
 <a href="https://github.com/twoye0/marketsense-ai">Code and results</a>
 </article>
 <div class="more">
-<div><a class="shot" href="slides/beconomy.pdf"><img src="img/beconomy.webp" width="720" height="405" loading="lazy" alt="Beconomy app screen with a bee character"></a><h3>Beconomy</h3><p class="meta">Team of five, Spring 2026</p><p>A fintech app prototype with a bee that checks your calendar, estimates what you will spend, and nags you when you overspend. I helped plan and build it, and gave the final presentation.</p><a href="slides/beconomy.pdf">Slides (PDF, Korean)</a></div>
-<div><a class="shot" href="slides/capm.pdf"><img src="img/capm.webp" width="720" height="405" loading="lazy" alt="Efficient frontier and capital market line for three Korean stocks"></a><h3>CAPM portfolio analysis</h3><p class="meta">Team lead, team of three, Fall 2025</p><p>A Python program that takes three stocks, draws the efficient frontier and capital market line, and finds the mix with the best return for its risk.</p><a href="slides/capm.pdf">Slides (PDF, Korean)</a></div>
-<div><a class="shot" href="img/humidifier-award.jpg"><img src="img/award.webp" width="720" height="405" loading="lazy" alt="Creativity award certificate from the Creative N-Tree Camp"></a><h3>AI humidifier</h3><p class="meta">Team lead, 2024</p><p>A humidifier prototype with temperature and humidity sensors on an Arduino. It won the university President's Award for creativity.</p><a href="img/humidifier-award.jpg">Award day photo</a></div>
+<div><a class="shot" href="slides/beconomy.pdf"><img src="img/beconomy.webp" width="720" height="405" loading="lazy" alt="Beconomy app screen with a bee character"></a><h3>Beconomy</h3><p class="meta">Team of five, Spring 2026</p><p>A budgeting app where a bee checks your calendar, estimates what you will spend, and nags you when you overspend.</p><div class="out"><h4>Outcome</h4><p>An app prototype with budgeting, spending records and a spending-type quiz. I gave the final presentation. A+ in the course.</p></div><p class="go"><a href="slides/beconomy.pdf">Slides (PDF, Korean)</a></p></div>
+<div><a class="shot" href="slides/capm.pdf"><img src="img/capm.webp" width="720" height="405" loading="lazy" alt="Efficient frontier and capital market line for three Korean stocks"></a><h3>CAPM portfolio analysis</h3><p class="meta">Team lead, team of three, Fall 2025</p><p>A Python program that takes three stocks and finds the mix with the best return for its risk.</p><div class="out"><h4>Outcome</h4><p>For Samsung Electronics, SK hynix and Hyundai Motor, it picked 57% SK hynix and 43% Hyundai. A+ in the course.</p></div><p class="go"><a href="slides/capm.pdf">Slides (PDF, Korean)</a></p></div>
+<div><a class="shot" href="img/humidifier-award.jpg"><img src="img/award.webp" width="720" height="405" loading="lazy" alt="Creativity award certificate from the Creative N-Tree Camp"></a><h3>AI humidifier</h3><p class="meta">Team lead, 2024</p><p>A humidifier with temperature and humidity sensors. I led the team and worked on the Arduino wiring.</p><div class="out"><h4>Outcome</h4><p>A prototype that won the university President's Award for creativity.</p></div><p class="go"><a href="img/humidifier-award.jpg">Award day photo</a></p></div>
 </div>
 </section>
 
