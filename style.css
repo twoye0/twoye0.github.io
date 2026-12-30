@@ -1,4 +1,4 @@
-:root{color-scheme:light;--sun:#16264f;--ink:#16264f;--soft:#3a4460;--coral:#2f6fde;--on:#ffffff;--pop:#7fb4ff;--line:#d9dbe4}
+:root{color-scheme:light;--sun:#16264f;--ink:#16264f;--soft:#3a4460;--coral:#2f6fde;--on:#ffffff;--pop:#7fb4ff;--line:#d9dbe4;--sub:#4266a8}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:#fff;color:var(--ink);font:18px/1.65 "IBM Plex Sans","Apple SD Gothic Neo","Noto Sans KR",sans-serif}
@@ -23,8 +23,8 @@ canvas{display:block;width:100%;height:clamp(230px,42vh,400px)}
 .plot:has(input:focus-visible){outline:3px solid var(--pop);outline-offset:6px}
 section{padding-block:clamp(36px,5vw,64px)}
 h1{font-size:clamp(32px,4.4vw,42px);line-height:1.1;letter-spacing:-.01em;margin:0 0 20px}
-h2{font-size:28px;line-height:1.1;letter-spacing:-.01em;margin:0 0 22px}
-h3{font-size:21px;line-height:1.3;margin:0 0 6px}
+h2{font-size:32px;line-height:1.1;letter-spacing:-.01em;margin:0 0 22px}
+h3{color:var(--sub);font-size:21px;line-height:1.3;margin:0 0 6px}
 p{margin:0 0 14px;max-width:68ch;color:var(--soft)}
 b,strong{color:var(--ink);font-weight:600}
 .links{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:14px;font-weight:600;color:var(--ink)}
@@ -34,7 +34,7 @@ b,strong{color:var(--ink);font-weight:600}
 .meta{font-size:16px;margin-bottom:6px}
 #news{padding-top:0}
 dl{margin:0;display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px 20px}
-dt{font-weight:600}dd{margin:0;color:var(--soft)}
+dt{font-weight:600;color:var(--sub)}dd{margin:0;color:var(--soft)}
 .jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px;margin-bottom:28px}
 article{border-top:1px solid var(--line);padding-block:30px}
 article img{display:block;width:100%;height:auto;margin:20px 0 14px}
@@ -50,6 +50,7 @@ article:last-child{padding-bottom:0}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px}
 ul{list-style:none;margin:0;padding:0}
 li{padding-block:12px;border-top:1px solid var(--line)}
+li b{color:var(--sub)}
 li span{display:block;color:var(--soft);font-size:16px}
 footer{background:var(--ink);color:#fff;padding-block:40px 32px;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
 footer p{margin:0;color:#c9d3ea;flex:1 1 300px}
