@@ -32,6 +32,9 @@ b,strong{color:var(--ink);font-weight:600}
 .links svg{width:18px;height:18px;fill:currentColor;flex:none}
 .medal{width:16px;height:19px;vertical-align:-3px}
 .meta{font-size:16px;margin-bottom:6px}
+figure{margin:16px 0 18px}
+figure svg{display:block;width:100%;height:auto;font-size:14px}
+figcaption{font-size:15px;line-height:1.45;color:var(--soft);margin-top:8px}
 #news{padding-top:0}
 dl{margin:0;display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px 20px}
 dt{font-weight:600;color:var(--sub)}dd{margin:0;color:var(--soft)}
