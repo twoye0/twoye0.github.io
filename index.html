@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Yeyeong Lee</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Yeyeong (Elly) Lee, undergraduate researcher working on latent world models and flow-based generative models.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Main">
+<a href="#about">About</a><a href="#news">News</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#teaching">Teaching</a><a href="Yeyeong_Lee_CV.pdf">CV</a>
+</nav>
+
+<section id="top" style="padding-top:0">
+<canvas id="flow" role="img" aria-label="Dots flowing from random noise into the name Yeyeong Lee"></canvas>
+<div class="plot">
+<svg id="plot" aria-hidden="true"></svg>
+<input id="t" type="range" min="0" max="1" step="0.001" value="1" aria-label="Time, from noise to the name">
+</div>
+</section>
+
+<section id="about">
+<h1>Hi, I'm Yeyeong.</h1>
+<p>I also go by Elly. I'm an undergraduate in Financial Mathematics at <b>Gachon University</b>, graduating in February 2028. I rank first in my class of 77, with a GPA of 4.43/4.50.&nbsp;<svg class="medal" viewBox="0 0 20 24" aria-hidden="true"><path fill="#a3a6ad" d="M3 0h5l3 7-4 2zM17 0h-5L9 7l4 2z"/><circle cx="10" cy="16" r="7.500" fill="#63666e"/><path fill="#fff" d="m10 11.500 1.350 2.750 3.050.450-2.200 2.150.500 3.050L10 18.450 7.300 19.900l.500-3.050-2.200-2.150 3.050-.450z"/></svg></p>
+<p>Since October 2026 I have been a research intern at the <b>Visual and Geometric Intelligence Lab</b>, Seoul National University, with Prof. <b>Jaesik Park</b>. I work on latent world models, mainly on how to give them a goal without using a goal image. I'm also interested in flow-based generative models.</p>
+<p>Earlier in 2026 I was a research assistant for Prof. <b>Namkyeong Cho</b> at Gachon, reading papers and running benchmarks on physics-informed neural networks.</p>
+<p class="links"><a href="mailto:ellyarchive33@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20l-10 8.200zM0 5.600V18.500A1.500 1.500 0 0 0 1.500 20h21a1.500 1.500 0 0 0 1.500-1.500V5.600l-12 9.900z"/></svg>ellyarchive33@gmail.com</a><a href="Yeyeong_Lee_CV.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 0h9v7h7v15a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM16 0l5 5h-5zM7 11v2h10v-2zM7 15v2h10v-2zM7 19v2h6v-2z"/></svg>CV</a><a href="https://github.com/twoye0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a><a href="https://www.linkedin.com/in/yeyeong-lee33"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M2 0h20a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM3.600 9v11.400h3.500V9zM5.350 3.300a2.050 2.050 0 1 0 0 4.100 2.050 2.050 0 0 0 0-4.100zM9.300 9v11.400h3.500v-5.600c0-1.500.300-2.900 2.100-2.900s1.900 1.700 1.900 3v5.500h3.500v-6.200c0-3.100-.700-5.400-4.300-5.400-1.700 0-2.800.900-3.300 1.800V9z"/></svg>LinkedIn</a></p>
+</section>
+
+<section id="news">
+<h2>News</h2>
+<dl>
+<dt>Dec 2026</dt><dd>Put <b>MarketSense AI</b>, our team project on the Korean stock market, on GitHub.</dd>
+<dt>Nov 2026</dt><dd>Ran two sets of toy experiments on JEPA: mean collapse and hidden-state tracking.</dd>
+<dt>Oct 2026</dt><dd>Joined the <b>VGI Lab</b> at Seoul National University.</dd>
+<dt>Jul 2026</dt><dd>Received the <b>National Excellence Scholarship</b> (Science and Engineering).</dd>
+<dt>Mar 2026</dt><dd>Started as a research assistant and a linear algebra TA at Gachon University.</dd>
+<dt>Jan 2025</dt><dd>Winter study abroad program at the <b>University of Sheffield</b>, UK.</dd>
+</dl>
+</section>
+
+<section id="research">
+<h2>Research</h2>
+<div class="jobs">
+<div><h3><a href="https://jaesik.info/">Seoul National University, VGI Lab</a></h3><p class="meta">Undergraduate research intern with Prof. Jaesik Park, Oct 2026 to present</p><p>Some latent world models plan toward a goal image. Often, though, only part of that image matters, such as where an object should be and which way it should face. I study how to state just that part as the goal and still get a good plan.</p>
+<p>So far I have been working with the Push-T task. I test whether an object's position and angle can be read from the model's latent space, turn them into a planning cost, and compare the plans with ones made from a goal image.</p></div>
+<div><h3><a href="https://sites.google.com/view/namkyeong-cho">Gachon University</a></h3><p class="meta">Undergraduate research assistant with Prof. Namkyeong Cho, Mar to Aug 2026</p><p>Physics-informed neural networks for time-dependent PDEs. I ran five benchmarks with the published Time-Induced Neural Network code and compared them with the paper.</p>
+<p>I also looked at how the network's first-layer weights change over time on the viscous Burgers equation, and presented papers on neural PDE solvers and diffusion models.</p></div>
+</div>
+
+<article>
+<h3>Does CFG make a flow map simpler?</h3>
+<p>Classifier-free guidance is known to help flow-map models train. I checked whether it also makes the map itself simpler, using a 2D example where the exact velocity is known. The complexity measure dropped from 1.25 to 0.58 as guidance went from 1 to 4.</p>
+<div class="wide"><img src="img/cfg.webp" width="1600" height="442" alt="Three plots showing contraction, mapping complexity and its change over time as guidance grows"></div>
+<a href="https://github.com/twoye0/cfg-flow-complexity">Code and results</a>
+</article>
+<article>
+<h3>Does a JEPA predictor collapse to the mean?</h3>
+<p>One worry about JEPA is that the predictor just learns to output the average. In these toy experiments that happened only when the input said nothing about the target. In the shell game experiment, the encoder was the part that collapsed.</p>
+<div class="wide"><img src="img/collapse.webp" width="1600" height="465" loading="lazy" alt="Shell game experiment: encoder distance, tracking accuracy and predicted latents"></div>
+<a href="https://github.com/twoye0/jepa-mean-collapse">Code and results</a>
+</article>
+<article>
+<h3>Can a toy JEPA track a hidden state?</h3>
+<p>The model sees positions only, and I tested whether it picks up velocity. It looked like it did, but an untrained network scored almost as well. So this setup can't show that JEPA training is the reason.</p>
+<div class="wide"><img src="img/tracking.webp" width="1600" height="533" loading="lazy" alt="Velocity probe error for trained and untrained recurrent models"></div>
+<a href="https://github.com/twoye0/jepa-state-tracking">Code and results</a>
+</article>
+</section>
+
+<section id="projects" style="padding-top:0">
+<h2>Projects</h2>
+<article>
+<h3>MarketSense AI</h3>
+<p class="meta">Team lead, team of four, Fall 2026</p>
+<p>We sorted about 30 years of KOSPI trading days into four market regimes, then compared a few rules for how much stock to hold in each. There is also a simulator where you pick your own weekly stock weight.</p>
+<div class="bars" role="group" aria-label="KOSPI market regimes">
+<div class="head"><span>Market regime</span><span>Yearly volatility</span><span>Fall from 60-day high</span></div>
+<div><span>Calm, rising</span><span><i style="width:15.6%"></i>15.6%</span><span><i class="c" style="width:6.4%"></i>3.2%</span></div>
+<div><span>Mild, falling</span><span><i style="width:33.5%"></i>33.5%</span><span><i class="c" style="width:29.0%"></i>14.5%</span></div>
+<div><span>Choppy, rising</span><span><i style="width:44.8%"></i>44.8%</span><span><i class="c" style="width:10.6%"></i>5.3%</span></div>
+<div><span>Turbulent, falling</span><span><i style="width:63.9%"></i>63.9%</span><span><i class="c" style="width:59.8%"></i>29.9%</span></div>
+</div>
+<a href="https://github.com/twoye0/marketsense-ai">Code and results</a>
+</article>
+<div class="more">
+<div><a class="shot" href="slides/beconomy.pdf"><img src="img/beconomy.webp" width="720" height="405" loading="lazy" alt="Beconomy app screen with a bee character"></a><h3>Beconomy</h3><p class="meta">Team of five, Spring 2026</p><p>A fintech app prototype with a bee that checks your calendar, estimates what you will spend, and nags you when you overspend. I helped plan and build it, and gave the final presentation.</p><a href="slides/beconomy.pdf">Slides (PDF, Korean)</a></div>
+<div><a class="shot" href="slides/capm.pdf"><img src="img/capm.webp" width="720" height="405" loading="lazy" alt="Efficient frontier and capital market line for three Korean stocks"></a><h3>CAPM portfolio analysis</h3><p class="meta">Team lead, team of three, Fall 2025</p><p>A Python program that takes three stocks, draws the efficient frontier and capital market line, and finds the mix with the best return for its risk.</p><a href="slides/capm.pdf">Slides (PDF, Korean)</a></div>
+<div><a class="shot" href="img/humidifier-award.jpg"><img src="img/award.webp" width="720" height="405" loading="lazy" alt="Creativity award certificate from the Creative N-Tree Camp"></a><h3>AI humidifier</h3><p class="meta">Team lead, 2024</p><p>A humidifier prototype with temperature and humidity sensors on an Arduino. It won the university President's Award for creativity.</p><a href="img/humidifier-award.jpg">Award day photo</a></div>
+</div>
+</section>
+
+<section id="teaching" class="two">
+<div><h2>Teaching</h2><ul>
+<li><b>Teaching assistant, Linear Algebra</b><span>Gachon University, Mar to Aug 2026</span></li>
+<li><b>Calculus tutor</b><span>Gachon University, Fall 2025 and Fall 2026</span></li>
+<li><b>High school math teacher, part-time</b><span>Private math academy, 2024 to early 2026</span></li>
+<li><b>Student instructor, Calculus I</b><span>Demonstration lecture, May 2025</span></li>
+</ul></div>
+<div><h2>Education and awards</h2><ul>
+<li><b>B.S. in Financial Mathematics, Gachon University</b><span>Expected Feb 2028. GPA 4.43/4.50. Ranked 1st of 77 as of Spring 2026</span></li>
+<li><b>National Excellence Scholarship (Science and Engineering)</b><span>Korea Student Aid Foundation, Spring and Fall 2026</span></li>
+<li><b>Academic Excellence Scholarship, Gachon University</b><span>Selected four semesters in a row, Fall 2024 to Spring 2026</span></li>
+<li><b>President's Award for creativity, Gachon University</b><span>2024, for the AI humidifier project</span></li>
+</ul></div>
+</section>
+
+<footer>
+<p><b>Thanks for stopping by.</b> If something here caught your interest, I'd love to hear from you.</p>
+<div class="icons"><a href="mailto:ellyarchive33@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20l-10 8.200zM0 5.600V18.500A1.500 1.500 0 0 0 1.500 20h21a1.500 1.500 0 0 0 1.500-1.500V5.600l-12 9.900z"/></svg></a><a href="Yeyeong_Lee_CV.pdf" aria-label="CV" title="CV"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 0h9v7h7v15a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM16 0l5 5h-5zM7 11v2h10v-2zM7 15v2h10v-2zM7 19v2h6v-2z"/></svg></a><a href="https://github.com/twoye0" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://www.linkedin.com/in/yeyeong-lee33" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M2 0h20a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM3.600 9v11.400h3.500V9zM5.350 3.300a2.050 2.050 0 1 0 0 4.100 2.050 2.050 0 0 0 0-4.100zM9.300 9v11.400h3.500v-5.600c0-1.500.300-2.900 2.100-2.900s1.900 1.700 1.900 3v5.500h3.500v-6.200c0-3.100-.700-5.400-4.300-5.400-1.700 0-2.800.900-3.300 1.800V9z"/></svg></a></div>
+<small>© 2026 Yeyeong Lee. Last updated December 2026.</small>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
